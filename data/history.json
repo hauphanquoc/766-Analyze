@@ -1,5 +1,115 @@
 [
   {
+    "timestamp": "2026-11-29T04:20:58.146Z",
+    "type": "SYNC",
+    "date": "2026-11-29",
+    "durationMs": 5534,
+    "totalScore": 85.98,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-28T23:00:07.965Z",
+    "type": "SYNC",
+    "date": "2026-11-29",
+    "durationMs": 5910,
+    "totalScore": 85.91,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-27T23:00:09.779Z",
+    "type": "SYNC",
+    "date": "2026-11-28",
+    "durationMs": 7709,
+    "totalScore": 85.9,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-26T23:00:09.703Z",
+    "type": "SYNC",
+    "date": "2026-11-27",
+    "durationMs": 7729,
+    "totalScore": 85.84,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-25T23:00:11.657Z",
+    "type": "SYNC",
+    "date": "2026-11-26",
+    "durationMs": 9672,
+    "totalScore": 85.81,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-24T23:00:12.062Z",
+    "type": "SYNC",
+    "date": "2026-11-25",
+    "durationMs": 10070,
+    "totalScore": 85.75,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-23T23:00:12.038Z",
+    "type": "SYNC",
+    "date": "2026-11-24",
+    "durationMs": 10124,
+    "totalScore": 85.74,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-23T01:03:39.259Z",
+    "type": "SYNC",
+    "date": "2026-11-23",
+    "durationMs": 8955,
+    "totalScore": 85.72,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-22T23:00:09.104Z",
+    "type": "SYNC",
+    "date": "2026-11-23",
+    "durationMs": 7117,
+    "totalScore": 85.72,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-21T23:00:11.512Z",
+    "type": "SYNC",
+    "date": "2026-11-22",
+    "durationMs": 9464,
+    "totalScore": 85.71,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-11-20T23:00:10.066Z",
+    "type": "SYNC",
+    "date": "2026-11-21",
+    "durationMs": 8037,
+    "totalScore": 85.62,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
     "timestamp": "2026-11-20T08:13:06.531Z",
     "type": "SYNC",
     "date": "2026-11-20",
@@ -377,110 +487,6 @@
     "date": "2026-10-25",
     "durationMs": 6790,
     "totalScore": 66.62,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-24T23:00:08.073Z",
-    "type": "LOCAL_CRON_6AM",
-    "date": "2026-10-25",
-    "totalScore": 66.62,
-    "classification": "Trung bình",
-    "success": true
-  },
-  {
-    "timestamp": "2026-10-23T23:00:09.352Z",
-    "type": "SYNC",
-    "date": "2026-10-24",
-    "durationMs": 7288,
-    "totalScore": 66.65,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-23T23:00:07.331Z",
-    "type": "LOCAL_CRON_6AM",
-    "date": "2026-10-24",
-    "totalScore": 66.65,
-    "classification": "Trung bình",
-    "success": true
-  },
-  {
-    "timestamp": "2026-10-22T23:00:10.128Z",
-    "type": "SYNC",
-    "date": "2026-10-23",
-    "durationMs": 7241,
-    "totalScore": 66.56,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-21T23:00:08.868Z",
-    "type": "SYNC",
-    "date": "2026-10-22",
-    "durationMs": 6800,
-    "totalScore": 66.45,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-20T23:00:09.418Z",
-    "type": "SYNC",
-    "date": "2026-10-21",
-    "durationMs": 7385,
-    "totalScore": 66.07,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-20T08:34:50.952Z",
-    "type": "SYNC",
-    "date": "2026-10-20",
-    "durationMs": 7634,
-    "totalScore": 66.07,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-19T23:00:09.565Z",
-    "type": "SYNC",
-    "date": "2026-10-20",
-    "durationMs": 6997,
-    "totalScore": 66.07,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-19T23:00:07.179Z",
-    "type": "LOCAL_CRON_6AM",
-    "date": "2026-10-20",
-    "totalScore": 66.07,
-    "classification": "Trung bình",
-    "success": true
-  },
-  {
-    "timestamp": "2026-10-18T23:00:09.700Z",
-    "type": "SYNC",
-    "date": "2026-10-19",
-    "durationMs": 7131,
-    "totalScore": 65.97,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-10-17T23:00:09.630Z",
-    "type": "SYNC",
-    "date": "2026-10-18",
-    "durationMs": 7092,
-    "totalScore": 65.98,
     "classification": "Trung bình",
     "success": true,
     "unitsCount": 115
