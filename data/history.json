@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-11T01:27:29.564Z",
+    "type": "SYNC",
+    "date": "2026-12-11",
+    "durationMs": 5762,
+    "totalScore": 87.02,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-11T00:59:21.314Z",
+    "type": "SYNC",
+    "date": "2026-12-11",
+    "durationMs": 7318,
+    "totalScore": 87.02,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-10T23:00:11.105Z",
+    "type": "SYNC",
+    "date": "2026-12-11",
+    "durationMs": 8925,
+    "totalScore": 87.01,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-09T23:00:11.440Z",
+    "type": "SYNC",
+    "date": "2026-12-10",
+    "durationMs": 9379,
+    "totalScore": 86.96,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
     "timestamp": "2026-12-09T01:37:04.839Z",
     "type": "SYNC",
     "date": "2026-12-09",
@@ -453,46 +493,6 @@
     "date": "2026-11-09",
     "durationMs": 58108,
     "totalScore": 64.56,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-08T23:00:52.767Z",
-    "type": "SYNC",
-    "date": "2026-11-09",
-    "durationMs": 50029,
-    "totalScore": 64.56,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-07T23:00:09.647Z",
-    "type": "SYNC",
-    "date": "2026-11-08",
-    "durationMs": 6944,
-    "totalScore": 67.69,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-06T23:00:09.151Z",
-    "type": "SYNC",
-    "date": "2026-11-07",
-    "durationMs": 6427,
-    "totalScore": 67.7,
-    "classification": "Trung bình",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-05T23:00:10.014Z",
-    "type": "SYNC",
-    "date": "2026-11-06",
-    "durationMs": 7300,
-    "totalScore": 67.5,
     "classification": "Trung bình",
     "success": true,
     "unitsCount": 115
