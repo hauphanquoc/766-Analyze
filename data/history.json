@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-16T00:55:53.541Z",
+    "type": "SYNC",
+    "date": "2026-12-16",
+    "durationMs": 5186,
+    "totalScore": 87.16,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-15T23:00:12.057Z",
+    "type": "SYNC",
+    "date": "2026-12-16",
+    "durationMs": 9831,
+    "totalScore": 87.15,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
     "timestamp": "2026-12-15T03:55:04.044Z",
     "type": "SYNC",
     "date": "2026-12-15",
@@ -478,23 +498,5 @@
     "durationMs": 5076,
     "success": true,
     "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-11T23:00:12.010Z",
-    "type": "SYNC",
-    "date": "2026-11-12",
-    "durationMs": 9327,
-    "totalScore": 84.42,
-    "classification": "Tốt",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-11T23:00:09.386Z",
-    "type": "LOCAL_CRON_6AM",
-    "date": "2026-11-12",
-    "totalScore": 84.42,
-    "classification": "Tốt",
-    "success": true
   }
 ]

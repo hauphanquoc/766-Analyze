@@ -1,8 +1,8 @@
 {
   "year": 2026,
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-15T03:55:04.294Z",
-  "updatedAtVN": "10:55 15/12/2026 (giờ Việt Nam)",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T00:55:53.754Z",
+  "updatedAtVN": "07:55 16/12/2026 (giờ Việt Nam)",
   "totalCount": 34,
   "overview": {
     "departmentName": "Cả nước",
@@ -856,5 +856,5 @@
       "rank_TTTT": 27
     }
   ],
-  "durationMs": 173
+  "durationMs": 163
 }
