@@ -1,5 +1,55 @@
 [
   {
+    "timestamp": "2026-12-19T01:58:28.531Z",
+    "type": "SYNC",
+    "date": "2026-12-19",
+    "durationMs": 4824,
+    "totalScore": 87.83,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-18T23:00:12.101Z",
+    "type": "SYNC",
+    "date": "2026-12-19",
+    "durationMs": 9714,
+    "totalScore": 87.8,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-17T23:00:11.772Z",
+    "type": "SYNC",
+    "date": "2026-12-18",
+    "durationMs": 9474,
+    "totalScore": 87.74,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-16T23:00:13.478Z",
+    "type": "SYNC",
+    "date": "2026-12-17",
+    "durationMs": 11155,
+    "totalScore": 87.71,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
+    "timestamp": "2026-12-16T02:14:48.392Z",
+    "type": "SYNC",
+    "date": "2026-12-16",
+    "durationMs": 5004,
+    "totalScore": 87.17,
+    "classification": "Tốt",
+    "success": true,
+    "unitsCount": 115
+  },
+  {
     "timestamp": "2026-12-16T00:55:53.541Z",
     "type": "SYNC",
     "date": "2026-12-16",
@@ -446,56 +496,6 @@
     "durationMs": 9270,
     "totalScore": 85.36,
     "classification": "Tốt",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-15T23:00:08.122Z",
-    "type": "SYNC",
-    "date": "2026-11-16",
-    "durationMs": 6253,
-    "totalScore": 85.28,
-    "classification": "Tốt",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-14T23:00:11.041Z",
-    "type": "SYNC",
-    "date": "2026-11-15",
-    "durationMs": 9264,
-    "totalScore": 85.27,
-    "classification": "Tốt",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-13T23:00:09.003Z",
-    "type": "SYNC",
-    "date": "2026-11-14",
-    "durationMs": 7255,
-    "totalScore": 85.27,
-    "classification": "Tốt",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-12T23:00:09.223Z",
-    "type": "SYNC",
-    "date": "2026-11-13",
-    "durationMs": 7463,
-    "totalScore": 84.69,
-    "classification": "Tốt",
-    "success": true,
-    "unitsCount": 115
-  },
-  {
-    "timestamp": "2026-11-12T03:39:56.843Z",
-    "type": "MANUAL_UPDATE_SCORES",
-    "date": "2026-11-12",
-    "totalScore": 84.7,
-    "classification": "Tốt",
-    "durationMs": 5076,
     "success": true,
     "unitsCount": 115
   }

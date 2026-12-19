@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "timestamp": "2026-12-16T00:55:52.777Z",
+  "timestamp": "2026-12-16T02:14:47.528Z",
   "year": 2026,
   "department": {
     "id": "019d2be3-6a85-74ec-a33c-a7c04919ba00",
@@ -8,9 +8,9 @@
     "code": "H15"
   },
   "overview": {
-    "totalScore": 87.16,
+    "totalScore": 87.17,
     "maxScore": 100,
-    "ratio": 87.16,
+    "ratio": 87.17,
     "classification": {
       "label": "Tốt",
       "grade": "good",
@@ -20,7 +20,7 @@
     "deltaDirection": "up",
     "collectedCount": 6,
     "totalExpected": 6,
-    "durationMs": 4230
+    "durationMs": 3951
   },
   "indicators": {
     "transparency": {
@@ -611,15 +611,15 @@
       "name": "Mức độ hài lòng",
       "shortName": "Mức độ hài lòng",
       "maxScore": 18,
-      "score": 16.7,
-      "ratio": 92.78,
+      "score": 16.71,
+      "ratio": 92.83,
       "metrics": [
         {
           "code": "PETITION_CLASSIFICATION_TTHC",
           "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
-          "numerator": 630,
-          "denominator": 749,
-          "ratio": 84.11,
+          "numerator": 631,
+          "denominator": 750,
+          "ratio": 84.13,
           "score": 0,
           "maxScore": 0,
           "applicable": true,
@@ -641,9 +641,9 @@
         {
           "code": "PETITION_PROCESSING_ON_TIME",
           "name": "Tỷ lệ PAKN xử lý đúng hạn",
-          "numerator": 685,
-          "denominator": 749,
-          "ratio": 91.46,
+          "numerator": 686,
+          "denominator": 750,
+          "ratio": 91.47,
           "score": 5.49,
           "maxScore": 6,
           "applicable": true,
@@ -653,10 +653,10 @@
         {
           "code": "PETITION_HANDLING_SATISFACTION",
           "name": "Tỷ lệ hài lòng trong xử lý PAKN",
-          "numerator": 651,
-          "denominator": 749,
-          "ratio": 86.92,
-          "score": 5.21,
+          "numerator": 652,
+          "denominator": 750,
+          "ratio": 86.93,
+          "score": 5.22,
           "maxScore": 6,
           "applicable": true,
           "breakdown": null,
@@ -2895,7 +2895,7 @@
           "onlineService": 8.03,
           "digitized": 16.02,
           "payment": 1.46,
-          "satisfaction": 15.83
+          "satisfaction": 15.74
         },
         "indicatorDetails": {
           "transparency": {
@@ -3183,16 +3183,16 @@
             ]
           },
           "satisfaction": {
-            "score": 15.83,
+            "score": 15.74,
             "maxScore": 18,
-            "ratio": 87.94,
+            "ratio": 87.44,
             "metrics": [
               {
                 "code": "PETITION_CLASSIFICATION_TTHC",
                 "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
-                "numerator": 45,
-                "denominator": 47,
-                "ratio": 95.74,
+                "numerator": 43,
+                "denominator": 45,
+                "ratio": 95.56,
                 "score": 0,
                 "maxScore": 0,
                 "applicable": true,
@@ -3214,10 +3214,10 @@
               {
                 "code": "PETITION_PROCESSING_ON_TIME",
                 "name": "Tỷ lệ PAKN xử lý đúng hạn",
-                "numerator": 40,
-                "denominator": 47,
-                "ratio": 85.11,
-                "score": 5.11,
+                "numerator": 38,
+                "denominator": 45,
+                "ratio": 84.44,
+                "score": 5.07,
                 "maxScore": 6,
                 "applicable": true,
                 "breakdown": null,
@@ -3226,10 +3226,10 @@
               {
                 "code": "PETITION_HANDLING_SATISFACTION",
                 "name": "Tỷ lệ hài lòng trong xử lý PAKN",
-                "numerator": 37,
-                "denominator": 47,
-                "ratio": 78.72,
-                "score": 4.72,
+                "numerator": 35,
+                "denominator": 45,
+                "ratio": 77.78,
+                "score": 4.67,
                 "maxScore": 6,
                 "applicable": true,
                 "breakdown": null,
@@ -3238,7 +3238,7 @@
             ]
           }
         },
-        "totalScore": 66.7,
+        "totalScore": 66.61,
         "maxScore": 100,
         "classification": {
           "label": "Trung bình",
@@ -6211,7 +6211,7 @@
           "onlineService": 8.03,
           "digitized": 16.02,
           "payment": 1.46,
-          "satisfaction": 15.83
+          "satisfaction": 15.74
         },
         "indicatorDetails": {
           "transparency": {
@@ -6499,16 +6499,16 @@
             ]
           },
           "satisfaction": {
-            "score": 15.83,
+            "score": 15.74,
             "maxScore": 18,
-            "ratio": 87.94,
+            "ratio": 87.44,
             "metrics": [
               {
                 "code": "PETITION_CLASSIFICATION_TTHC",
                 "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
-                "numerator": 45,
-                "denominator": 47,
-                "ratio": 95.74,
+                "numerator": 43,
+                "denominator": 45,
+                "ratio": 95.56,
                 "score": 0,
                 "maxScore": 0,
                 "applicable": true,
@@ -6530,10 +6530,10 @@
               {
                 "code": "PETITION_PROCESSING_ON_TIME",
                 "name": "Tỷ lệ PAKN xử lý đúng hạn",
-                "numerator": 40,
-                "denominator": 47,
-                "ratio": 85.11,
-                "score": 5.11,
+                "numerator": 38,
+                "denominator": 45,
+                "ratio": 84.44,
+                "score": 5.07,
                 "maxScore": 6,
                 "applicable": true,
                 "breakdown": null,
@@ -6542,10 +6542,10 @@
               {
                 "code": "PETITION_HANDLING_SATISFACTION",
                 "name": "Tỷ lệ hài lòng trong xử lý PAKN",
-                "numerator": 37,
-                "denominator": 47,
-                "ratio": 78.72,
-                "score": 4.72,
+                "numerator": 35,
+                "denominator": 45,
+                "ratio": 77.78,
+                "score": 4.67,
                 "maxScore": 6,
                 "applicable": true,
                 "breakdown": null,
@@ -6554,7 +6554,7 @@
             ]
           }
         },
-        "totalScore": 66.7,
+        "totalScore": 66.61,
         "maxScore": 100,
         "classification": {
           "label": "Trung bình",
@@ -40430,6 +40430,374 @@
       "rankInGroup": 70
     },
     {
+      "departmentId": "019d2be3-6a94-7330-86bd-1009c1499720",
+      "departmentName": "UBND xã Krông Búk",
+      "departmentCode": "H15.137",
+      "departmentType": "COMMUNE_PEOPLE_COMMITTEE",
+      "departmentLevel": "COMMUNE",
+      "levelLabel": "Cấp Xã / Đơn vị trực thuộc",
+      "scores": {
+        "transparency": 6,
+        "progress": 19.24,
+        "onlineService": 6.54,
+        "digitized": 19.23,
+        "payment": 6.8,
+        "satisfaction": 16.28
+      },
+      "indicatorDetails": {
+        "transparency": {
+          "score": 6,
+          "maxScore": 6,
+          "ratio": 100,
+          "metrics": [
+            {
+              "code": "PUBLISH_ON_TIME",
+              "name": "Tỷ lệ TTHC công bố đúng hạn",
+              "numerator": null,
+              "denominator": null,
+              "ratio": 0,
+              "score": 0,
+              "maxScore": 6,
+              "applicable": false,
+              "breakdown": null,
+              "note": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
+            },
+            {
+              "code": "PUBLIC_UPDATE_ON_TIME",
+              "name": "Tỷ lệ TTHC cập nhật, công khai đúng hạn",
+              "numerator": null,
+              "denominator": null,
+              "ratio": 0,
+              "score": 0,
+              "maxScore": 4,
+              "applicable": false,
+              "breakdown": null,
+              "note": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
+            },
+            {
+              "code": "PUBLIC_CONTENT_FULL",
+              "name": "Tỷ lệ TTHC công khai đầy đủ nội dung",
+              "numerator": null,
+              "denominator": null,
+              "ratio": 0,
+              "score": 0,
+              "maxScore": 2,
+              "applicable": false,
+              "breakdown": null,
+              "note": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
+            },
+            {
+              "code": "DOSSIER_SYNC",
+              "name": "Tỷ lệ hồ sơ đồng bộ lên Cổng DVCQG",
+              "numerator": 3743,
+              "denominator": 3743,
+              "ratio": 100,
+              "score": 6,
+              "maxScore": 6,
+              "applicable": true,
+              "breakdown": {
+                "excludedLate": 0,
+                "notSynced": 0
+              },
+              "note": "Chưa có dữ liệu từ hệ thống báo cáo Quốc gia"
+            }
+          ]
+        },
+        "progress": {
+          "score": 19.24,
+          "maxScore": 20,
+          "ratio": 96.22,
+          "isProgressDedicated": true,
+          "totalReceived": 3679,
+          "avgProcessingDays": 3.55,
+          "metrics": [
+            {
+              "code": "ON_TIME_AHEAD_OF_SCHEDULE",
+              "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
+              "numerator": 3540,
+              "denominator": 3679,
+              "ratio": 96.22,
+              "score": 19.24,
+              "maxScore": 20,
+              "applicable": true,
+              "breakdown": {
+                "overdue": 139,
+                "completed": 2761
+              },
+              "note": ""
+            }
+          ],
+          "onTime": {
+            "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
+            "desc": "Số hồ sơ giải quyết trước hạn, đúng hạn trên tổng số hồ sơ tiếp nhận",
+            "numerator": 3540,
+            "denominator": 3679,
+            "ratio": 96.22,
+            "score": 19.24,
+            "maxScore": 20
+          },
+          "overdue": {
+            "name": "Hồ sơ giải quyết quá hạn",
+            "desc": "Số hồ sơ giải quyết quá hạn trên tổng số hồ sơ tiếp nhận",
+            "numerator": 139,
+            "denominator": 3679,
+            "ratio": 3.78,
+            "score": null
+          }
+        },
+        "onlineService": {
+          "score": 6.54,
+          "maxScore": 10,
+          "ratio": 65.4,
+          "metrics": [
+            {
+              "code": "FORMALITY_ONLINE_PROVISION",
+              "name": "Tỷ lệ TTHC cung cấp dịch vụ công trực tuyến",
+              "numerator": 0,
+              "denominator": 0,
+              "ratio": 0,
+              "score": null,
+              "maxScore": 0,
+              "applicable": true,
+              "breakdown": {
+                "partial": 0,
+                "full": 0
+              },
+              "note": ""
+            },
+            {
+              "code": "ONLINE_SERVICE_HAS_DOSSIER",
+              "name": "Tỷ lệ dịch vụ công trực tuyến có phát sinh hồ sơ trực tuyến",
+              "numerator": 54,
+              "denominator": 397,
+              "ratio": 13.6,
+              "score": 0.54,
+              "maxScore": 4,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "DOSSIER_ONLINE_CHANNEL",
+              "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
+              "numerator": 3672,
+              "denominator": 3679,
+              "ratio": 99.81,
+              "score": 6,
+              "maxScore": 6,
+              "applicable": true,
+              "breakdown": {
+                "direct": 7,
+                "postal": 0
+              },
+              "note": ""
+            }
+          ]
+        },
+        "digitized": {
+          "score": 19.23,
+          "maxScore": 22,
+          "ratio": 87.41,
+          "metrics": [
+            {
+              "code": "ORIGINAL_RESULT_AVAILABLE",
+              "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
+              "numerator": 2721,
+              "denominator": 2789,
+              "ratio": 97.56,
+              "score": 5.85,
+              "maxScore": 6,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
+              "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
+              "numerator": 2786,
+              "denominator": 2789,
+              "ratio": 99.89,
+              "score": 4,
+              "maxScore": 4,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "REUSED_DIGITIZED_DATA",
+              "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
+              "numerator": 3327,
+              "denominator": 3726,
+              "ratio": 89.29,
+              "score": 2,
+              "maxScore": 2,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
+              "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
+              "numerator": 1657,
+              "denominator": 3726,
+              "ratio": 44.47,
+              "score": 1.78,
+              "maxScore": 4,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
+              "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
+              "numerator": 3725,
+              "denominator": 3726,
+              "ratio": 99.97,
+              "score": 2,
+              "maxScore": 2,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "CITIZEN_DATA_CONNECTED_FORMALITY",
+              "name": "Tỷ lệ TTHC triển khai kết nối, chia sẻ dữ liệu dân cư phục vụ GQ TTHC",
+              "numerator": 315,
+              "denominator": 393,
+              "ratio": 80.15,
+              "score": 1.6,
+              "maxScore": 2,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "ELECTRONIC_CERTIFIED_COPY",
+              "name": "Tỷ lệ cung cấp dịch vụ chứng thực bản sao điện tử từ bản chính",
+              "numerator": null,
+              "denominator": null,
+              "ratio": 100,
+              "score": 2,
+              "maxScore": 2,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            }
+          ]
+        },
+        "payment": {
+          "score": 6.8,
+          "maxScore": 10,
+          "ratio": 68,
+          "isPaymentDedicated": true,
+          "metrics": [
+            {
+              "code": "DOSSIER_ONLINE_PAYMENT",
+              "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
+              "numerator": 2134,
+              "denominator": 2463,
+              "ratio": 86.64,
+              "score": 5.2,
+              "maxScore": 6,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "FORMALITY_ONLINE_PAYMENT",
+              "name": "Tỷ lệ thủ tục hành chính có phát sinh thanh toán trực tuyến",
+              "numerator": 8,
+              "denominator": 25,
+              "ratio": 32,
+              "score": 0.8,
+              "maxScore": 2,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "FORMALITY_FEE_DOSSIER",
+              "name": "Tỷ lệ thủ tục hành chính có hồ sơ phát sinh nghĩa vụ tài chính",
+              "numerator": 8,
+              "denominator": 25,
+              "ratio": 32,
+              "score": 0.8,
+              "maxScore": 2,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            }
+          ]
+        },
+        "satisfaction": {
+          "score": 16.28,
+          "maxScore": 18,
+          "ratio": 90.44,
+          "metrics": [
+            {
+              "code": "PETITION_CLASSIFICATION_TTHC",
+              "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
+              "numerator": 5,
+              "denominator": 7,
+              "ratio": 71.43,
+              "score": 0,
+              "maxScore": 0,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "DOSSIER_RECEIVING_SATISFACTION",
+              "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
+              "numerator": 3576,
+              "denominator": 3726,
+              "ratio": 95.97,
+              "score": 6,
+              "maxScore": 6,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "PETITION_PROCESSING_ON_TIME",
+              "name": "Tỷ lệ PAKN xử lý đúng hạn",
+              "numerator": 6,
+              "denominator": 7,
+              "ratio": 85.71,
+              "score": 5.14,
+              "maxScore": 6,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            },
+            {
+              "code": "PETITION_HANDLING_SATISFACTION",
+              "name": "Tỷ lệ hài lòng trong xử lý PAKN",
+              "numerator": 6,
+              "denominator": 7,
+              "ratio": 85.71,
+              "score": 5.14,
+              "maxScore": 6,
+              "applicable": true,
+              "breakdown": null,
+              "note": ""
+            }
+          ]
+        }
+      },
+      "totalScore": 74.09,
+      "maxScore": 100,
+      "classification": {
+        "label": "Khá",
+        "grade": "fair",
+        "color": "#f59e0b"
+      },
+      "rank": 79,
+      "group": "COMMUNE",
+      "groupLabel": "Cấp Xã",
+      "rankInGroup": 71
+    },
+    {
       "departmentId": "019d2be3-6a94-7330-86bd-563685d1d017",
       "departmentName": "UBND xã Ea Phê",
       "departmentCode": "H15.154",
@@ -40786,374 +41154,6 @@
         }
       },
       "totalScore": 73.96,
-      "maxScore": 100,
-      "classification": {
-        "label": "Khá",
-        "grade": "fair",
-        "color": "#f59e0b"
-      },
-      "rank": 79,
-      "group": "COMMUNE",
-      "groupLabel": "Cấp Xã",
-      "rankInGroup": 71
-    },
-    {
-      "departmentId": "019d2be3-6a94-7330-86bd-1009c1499720",
-      "departmentName": "UBND xã Krông Búk",
-      "departmentCode": "H15.137",
-      "departmentType": "COMMUNE_PEOPLE_COMMITTEE",
-      "departmentLevel": "COMMUNE",
-      "levelLabel": "Cấp Xã / Đơn vị trực thuộc",
-      "scores": {
-        "transparency": 6,
-        "progress": 19.24,
-        "onlineService": 6.54,
-        "digitized": 19.23,
-        "payment": 6.6,
-        "satisfaction": 16.28
-      },
-      "indicatorDetails": {
-        "transparency": {
-          "score": 6,
-          "maxScore": 6,
-          "ratio": 100,
-          "metrics": [
-            {
-              "code": "PUBLISH_ON_TIME",
-              "name": "Tỷ lệ TTHC công bố đúng hạn",
-              "numerator": null,
-              "denominator": null,
-              "ratio": 0,
-              "score": 0,
-              "maxScore": 6,
-              "applicable": false,
-              "breakdown": null,
-              "note": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
-            },
-            {
-              "code": "PUBLIC_UPDATE_ON_TIME",
-              "name": "Tỷ lệ TTHC cập nhật, công khai đúng hạn",
-              "numerator": null,
-              "denominator": null,
-              "ratio": 0,
-              "score": 0,
-              "maxScore": 4,
-              "applicable": false,
-              "breakdown": null,
-              "note": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
-            },
-            {
-              "code": "PUBLIC_CONTENT_FULL",
-              "name": "Tỷ lệ TTHC công khai đầy đủ nội dung",
-              "numerator": null,
-              "denominator": null,
-              "ratio": 0,
-              "score": 0,
-              "maxScore": 2,
-              "applicable": false,
-              "breakdown": null,
-              "note": "Chỉ số chỉ tính điểm cho đơn vị cấp 1"
-            },
-            {
-              "code": "DOSSIER_SYNC",
-              "name": "Tỷ lệ hồ sơ đồng bộ lên Cổng DVCQG",
-              "numerator": 3743,
-              "denominator": 3743,
-              "ratio": 100,
-              "score": 6,
-              "maxScore": 6,
-              "applicable": true,
-              "breakdown": {
-                "excludedLate": 0,
-                "notSynced": 0
-              },
-              "note": "Chưa có dữ liệu từ hệ thống báo cáo Quốc gia"
-            }
-          ]
-        },
-        "progress": {
-          "score": 19.24,
-          "maxScore": 20,
-          "ratio": 96.22,
-          "isProgressDedicated": true,
-          "totalReceived": 3679,
-          "avgProcessingDays": 3.55,
-          "metrics": [
-            {
-              "code": "ON_TIME_AHEAD_OF_SCHEDULE",
-              "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-              "numerator": 3540,
-              "denominator": 3679,
-              "ratio": 96.22,
-              "score": 19.24,
-              "maxScore": 20,
-              "applicable": true,
-              "breakdown": {
-                "overdue": 139,
-                "completed": 2761
-              },
-              "note": ""
-            }
-          ],
-          "onTime": {
-            "name": "Tỷ lệ hồ sơ xử lý trước hạn, đúng hạn",
-            "desc": "Số hồ sơ giải quyết trước hạn, đúng hạn trên tổng số hồ sơ tiếp nhận",
-            "numerator": 3540,
-            "denominator": 3679,
-            "ratio": 96.22,
-            "score": 19.24,
-            "maxScore": 20
-          },
-          "overdue": {
-            "name": "Hồ sơ giải quyết quá hạn",
-            "desc": "Số hồ sơ giải quyết quá hạn trên tổng số hồ sơ tiếp nhận",
-            "numerator": 139,
-            "denominator": 3679,
-            "ratio": 3.78,
-            "score": null
-          }
-        },
-        "onlineService": {
-          "score": 6.54,
-          "maxScore": 10,
-          "ratio": 65.4,
-          "metrics": [
-            {
-              "code": "FORMALITY_ONLINE_PROVISION",
-              "name": "Tỷ lệ TTHC cung cấp dịch vụ công trực tuyến",
-              "numerator": 0,
-              "denominator": 0,
-              "ratio": 0,
-              "score": null,
-              "maxScore": 0,
-              "applicable": true,
-              "breakdown": {
-                "partial": 0,
-                "full": 0
-              },
-              "note": ""
-            },
-            {
-              "code": "ONLINE_SERVICE_HAS_DOSSIER",
-              "name": "Tỷ lệ dịch vụ công trực tuyến có phát sinh hồ sơ trực tuyến",
-              "numerator": 54,
-              "denominator": 397,
-              "ratio": 13.6,
-              "score": 0.54,
-              "maxScore": 4,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "DOSSIER_ONLINE_CHANNEL",
-              "name": "Tỷ lệ hồ sơ TTHC theo hình thức nộp hồ sơ trực tuyến",
-              "numerator": 3672,
-              "denominator": 3679,
-              "ratio": 99.81,
-              "score": 6,
-              "maxScore": 6,
-              "applicable": true,
-              "breakdown": {
-                "direct": 7,
-                "postal": 0
-              },
-              "note": ""
-            }
-          ]
-        },
-        "digitized": {
-          "score": 19.23,
-          "maxScore": 22,
-          "ratio": 87.41,
-          "metrics": [
-            {
-              "code": "ORIGINAL_RESULT_AVAILABLE",
-              "name": "Tỷ lệ hồ sơ thủ tục hành chính có cấp kết quả giải quyết thủ tục hành chính điện tử",
-              "numerator": 2721,
-              "denominator": 2789,
-              "ratio": 97.56,
-              "score": 5.85,
-              "maxScore": 6,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "SO_HOA_GIAY_TO_GIAI_QUYET",
-              "name": "Tỷ lệ hồ sơ thủ tục hành chính thực hiện số hóa hồ sơ",
-              "numerator": 2786,
-              "denominator": 2789,
-              "ratio": 99.89,
-              "score": 4,
-              "maxScore": 4,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "REUSED_DIGITIZED_DATA",
-              "name": "Tỷ lệ hồ sơ khai thác, sử dụng lại thông tin, dữ liệu số hóa",
-              "numerator": 3327,
-              "denominator": 3726,
-              "ratio": 89.29,
-              "score": 2,
-              "maxScore": 2,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "SYNCED_WITH_DVCQG_PERSONAL_STORAGE",
-              "name": "Tỷ lệ hồ sơ TTHC được số hóa có kết nối, chia sẻ dữ liệu phục vụ tái sử dụng",
-              "numerator": 1657,
-              "denominator": 3726,
-              "ratio": 44.47,
-              "score": 1.78,
-              "maxScore": 4,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "CITIZEN_DATA_CONNECTED_DOSSIER",
-              "name": "Tỷ lệ hồ sơ TTHC có sử dụng thông tin, dữ liệu dân cư",
-              "numerator": 3725,
-              "denominator": 3726,
-              "ratio": 99.97,
-              "score": 2,
-              "maxScore": 2,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "CITIZEN_DATA_CONNECTED_FORMALITY",
-              "name": "Tỷ lệ TTHC triển khai kết nối, chia sẻ dữ liệu dân cư phục vụ GQ TTHC",
-              "numerator": 315,
-              "denominator": 393,
-              "ratio": 80.15,
-              "score": 1.6,
-              "maxScore": 2,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "ELECTRONIC_CERTIFIED_COPY",
-              "name": "Tỷ lệ cung cấp dịch vụ chứng thực bản sao điện tử từ bản chính",
-              "numerator": null,
-              "denominator": null,
-              "ratio": 100,
-              "score": 2,
-              "maxScore": 2,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            }
-          ]
-        },
-        "payment": {
-          "score": 6.6,
-          "maxScore": 10,
-          "ratio": 66,
-          "isPaymentDedicated": true,
-          "metrics": [
-            {
-              "code": "DOSSIER_ONLINE_PAYMENT",
-              "name": "Tỷ lệ hồ sơ có giao dịch thanh toán trực tuyến",
-              "numerator": 2134,
-              "denominator": 2463,
-              "ratio": 86.64,
-              "score": 5.2,
-              "maxScore": 6,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "FORMALITY_ONLINE_PAYMENT",
-              "name": "Tỷ lệ thủ tục hành chính có phát sinh thanh toán trực tuyến",
-              "numerator": 7,
-              "denominator": 25,
-              "ratio": 28,
-              "score": 0.7,
-              "maxScore": 2,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "FORMALITY_FEE_DOSSIER",
-              "name": "Tỷ lệ thủ tục hành chính có hồ sơ phát sinh nghĩa vụ tài chính",
-              "numerator": 7,
-              "denominator": 25,
-              "ratio": 28,
-              "score": 0.7,
-              "maxScore": 2,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            }
-          ]
-        },
-        "satisfaction": {
-          "score": 16.28,
-          "maxScore": 18,
-          "ratio": 90.44,
-          "metrics": [
-            {
-              "code": "PETITION_CLASSIFICATION_TTHC",
-              "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
-              "numerator": 5,
-              "denominator": 7,
-              "ratio": 71.43,
-              "score": 0,
-              "maxScore": 0,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "DOSSIER_RECEIVING_SATISFACTION",
-              "name": "Tỷ lệ hài lòng trong tiếp nhận, giải quyết TTHC",
-              "numerator": 3576,
-              "denominator": 3726,
-              "ratio": 95.97,
-              "score": 6,
-              "maxScore": 6,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "PETITION_PROCESSING_ON_TIME",
-              "name": "Tỷ lệ PAKN xử lý đúng hạn",
-              "numerator": 6,
-              "denominator": 7,
-              "ratio": 85.71,
-              "score": 5.14,
-              "maxScore": 6,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            },
-            {
-              "code": "PETITION_HANDLING_SATISFACTION",
-              "name": "Tỷ lệ hài lòng trong xử lý PAKN",
-              "numerator": 6,
-              "denominator": 7,
-              "ratio": 85.71,
-              "score": 5.14,
-              "maxScore": 6,
-              "applicable": true,
-              "breakdown": null,
-              "note": ""
-            }
-          ]
-        }
-      },
-      "totalScore": 73.89,
       "maxScore": 100,
       "classification": {
         "label": "Khá",
@@ -53322,7 +53322,7 @@
         "onlineService": 8.03,
         "digitized": 16.02,
         "payment": 1.46,
-        "satisfaction": 15.83
+        "satisfaction": 15.74
       },
       "indicatorDetails": {
         "transparency": {
@@ -53610,16 +53610,16 @@
           ]
         },
         "satisfaction": {
-          "score": 15.83,
+          "score": 15.74,
           "maxScore": 18,
-          "ratio": 87.94,
+          "ratio": 87.44,
           "metrics": [
             {
               "code": "PETITION_CLASSIFICATION_TTHC",
               "name": "Tỷ lệ PAKN về quy định, thủ tục hành chính",
-              "numerator": 45,
-              "denominator": 47,
-              "ratio": 95.74,
+              "numerator": 43,
+              "denominator": 45,
+              "ratio": 95.56,
               "score": 0,
               "maxScore": 0,
               "applicable": true,
@@ -53641,10 +53641,10 @@
             {
               "code": "PETITION_PROCESSING_ON_TIME",
               "name": "Tỷ lệ PAKN xử lý đúng hạn",
-              "numerator": 40,
-              "denominator": 47,
-              "ratio": 85.11,
-              "score": 5.11,
+              "numerator": 38,
+              "denominator": 45,
+              "ratio": 84.44,
+              "score": 5.07,
               "maxScore": 6,
               "applicable": true,
               "breakdown": null,
@@ -53653,10 +53653,10 @@
             {
               "code": "PETITION_HANDLING_SATISFACTION",
               "name": "Tỷ lệ hài lòng trong xử lý PAKN",
-              "numerator": 37,
-              "denominator": 47,
-              "ratio": 78.72,
-              "score": 4.72,
+              "numerator": 35,
+              "denominator": 45,
+              "ratio": 77.78,
+              "score": 4.67,
               "maxScore": 6,
               "applicable": true,
               "breakdown": null,
@@ -53665,7 +53665,7 @@
           ]
         }
       },
-      "totalScore": 66.7,
+      "totalScore": 66.61,
       "maxScore": 100,
       "classification": {
         "label": "Trung bình",
